@@ -1,0 +1,67 @@
+[2026-11-28 04:13:01.869] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.882] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.893] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.904] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.915] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.934] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.945] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:01.957] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:13.424] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Etat
+[2026-11-28 04:13:14.413] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 2 pixels
+[2026-11-28 04:13:14.426] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 3 pixels
+[2026-11-28 04:13:14.437] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 4 pixels
+[2026-11-28 04:13:14.449] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 5 pixels
+[2026-11-28 04:13:14.460] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 7 pixels
+[2026-11-28 04:13:14.472] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 8 pixels
+[2026-11-28 04:13:14.483] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 9 pixels
+[2026-11-28 04:13:14.495] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 10 pixels
+[2026-11-28 04:13:14.506] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 11 pixels
+[2026-11-28 04:13:22.226] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Axe
+[2026-11-28 04:13:23.224] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.235] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.246] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.257] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.268] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.279] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.290] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.301] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:23.313] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 0 pixels
+[2026-11-28 04:13:41.861] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Evenement
+[2026-11-28 04:13:42.849] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.861] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.874] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.886] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.897] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.909] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.921] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.932] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:42.945] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:46.539] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Etat
+[2026-11-28 04:13:47.534] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.545] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.557] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.570] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.581] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.593] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.604] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:47.616] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Etat | Distance: 0 pixels
+[2026-11-28 04:13:51.750] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Axe
+[2026-11-28 04:13:52.745] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 22 pixels
+[2026-11-28 04:13:52.757] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 24 pixels
+[2026-11-28 04:13:52.769] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 25 pixels
+[2026-11-28 04:13:52.780] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 26 pixels
+[2026-11-28 04:13:52.791] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 27 pixels
+[2026-11-28 04:13:52.802] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 28 pixels
+[2026-11-28 04:13:52.813] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 29 pixels
+[2026-11-28 04:13:52.824] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 30 pixels
+[2026-11-28 04:13:52.835] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Axe | Distance: 31 pixels
+[2026-11-28 04:13:56.034] [INF] [default] [main.cpp:48 in operator()] -> Mode change : Par Evenement
+[2026-11-28 04:13:57.029] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.040] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.052] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.063] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.074] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.085] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.096] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.107] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels
+[2026-11-28 04:13:57.118] [INF] [default] [main.cpp:106 in nkmain] -> Temps: 1s | Mode: Par Evenement | Distance: 0 pixels

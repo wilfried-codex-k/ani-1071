@@ -1,0 +1,6 @@
+320x240, essai 1 : 162 us
+320x240, essai 2 : 163 us
+320x240, essai 3 : 161 us
+640x480, essai 1 : 642 us
+640x480, essai 2 : 641 us
+640x480, essai 3 : 643 us

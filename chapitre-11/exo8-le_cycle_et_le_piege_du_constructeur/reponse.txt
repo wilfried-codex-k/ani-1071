@@ -1,0 +1,8 @@
+La taille et le titre que j'ai obtenus dans chaque cas :
+Dans le premier cas (sans configuration), la fenêtre fait 960x540, c'est la taille par défaut du moteur. Dans le second cas (avec la configuration dans le constructeur), la fenêtre fait bien 800x600 avec mon titre. La configuration lue trop tard (dans OnInit) n'a aucun effet.
+
+Ce que l'ecran et le journal ont dit sans Clear et sans Display :
+Sans Clear, l'écran reste vide et le journal n'affiche aucune erreur. Sans Display, l'écran reste vide aussi : la trame est ouverte mais jamais présentée.
+
+Ou mon rectangle a deux coins est tombe, et pourquoi :
+En donnant (100, 450) et (300, 520), le moteur a lu left=100, top=450, width=300, height=520. Le rectangle est donc beaucoup plus grand et dépasse de l'écran vers le bas et la droite. Il faut donner le coin haut-gauche et les dimensions.

@@ -1,31 +1,35 @@
-#include <cstdio>
+#include "NKWindow/Core/NkWindow.h"
+#include "NKWindow/Core/NkWindowConfig.h"
+#include "NKCanvas/NkRenderWindow.h"
+#include "NKWindow/NKMain.h"
+#include "NKLogger/NkLog.h"
 
-int main()
+using namespace nkentseu;
+
+class AppPremiereImage : public NkCanvasApp
 {
-    printf("Simulation de la fenetre\n");
-    printf("Tapez 1 pour cliquer sur la croix, -1 pour quitter.\n\n");
-
-    int demandesFermeture = 0;
-    int evenement = 0;
-
-    while (evenement != -1)
+public:
+    // LA CONFIGURATION EST DANS LE CONSTRUCTEUR (C'est correct)
+    AppPremiereImage()
     {
-        scanf("%d", &evenement);
-
-        if (evenement == 1)
-        {
-            demandesFermeture++;
-            if (demandesFermeture == 1)
-            {
-                printf("fermeture refusee\n");
-            }
-            else
-            {
-                printf("fermeture acceptee\n");
-                evenement = -1; // On ferme le programme
-            }
-        }
+        Config().title = "Chapitre 11 - exo 8 (Correct)";
+        Config().width = 800;
+        Config().height = 600;
     }
 
-    return 0;
+    void OnRender(NkRenderWindow& cible) override
+    {
+        NkRenderer2D& r = cible.GetRenderer2D();
+
+        r.DrawFilledCircle(math::NkVec2f{200.f, 300.f}, 60.f, NkColor2D{220, 60, 60, 255}, 48);
+        r.DrawFilledRect(NkRect2f{350.f, 240.f, 160.f, 120.f}, NkColor2D{60, 160, 220, 255});
+        r.DrawLine(math::NkVec2f{50.f, 50.f}, math::NkVec2f{750.f, 550.f}, NkColor2D{240, 240, 240, 255}, 3.f);
+    }
+};
+
+int nkmain(const NkEntryState& etat)
+{
+    (void)etat;
+    AppPremiereImage app;
+    return app.Run();
 }

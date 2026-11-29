@@ -1,0 +1,42 @@
+$ jenga build --target Ani1071 --config Debug --platform Windows-x86_64 --jenga-file "C:/Users/Pro/Desktop/ani-1071/chapitre-10/exo9-les_trois_hauteurs_mesurees/Ani1071.jenga"
+
+Configuration: Debug
+Target:        Windows x86_64
+Toolchain:     clang-mingw
+
+Build Order (1 projects):
+  1. Ani1071 [WINDOWED_APP]
+
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║  Project: Ani1071                                                        Kind: WINDOWED_APP  ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+ℹ Found 1 source file(s)
+✓ All files up to date
+⚠ 'Ani1071.exe' est verrouille par un tiers ; j'attends jusqu'a 90s :
+    - 1576108 Ani1071
+✗ 'Ani1071.exe' est VERROUILLE : impossible de le remplacer.
+  Fichier : C:\Users\Pro\Desktop\ani-1071\chapitre-10\exo9-les_trois_hauteurs_mesurees\Build\Bin\Debug-Windows\Ani1071\Ani1071.exe
+  Attendu 90s sans qu'il se libere.
+  Tenu par :
+    - 1576108 Ani1071
+  ⚠️ N'arretez un processus qui n'est pas le votre qu'en connaissance
+     de cause : un antivirus, un indexeur ou un assistant d'editeur
+     relache seul, parfois apres de longues minutes.
+  Contournement immediat : l'autre configuration
+  (--config Debug / Release) ecrit dans un AUTRE fichier.
+  Reglage : JENGA_ATTENTE_VERROU=<secondes> (0 = echouer tout de suite).
+
+════════════════════════════════════════════════════════════════════════════════
+                                  BUILD FAILED                                  
+════════════════════════════════════════════════════════════════════════════════
+Projects Built:  0/1
+Failed:         1
+Time:           1m30.5s
+Status:         ✗ FAILURE
+════════════════════════════════════════════════════════════════════════════════
+
+Echecs (1) — a corriger :
+  ✗ Ani1071
+

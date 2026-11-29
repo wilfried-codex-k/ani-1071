@@ -1,0 +1,7 @@
+bandes, fenetre 800x600, viewport : 0 0 800 600
+bandes, fenetre 1227x1048, viewport : 0 63 1227 920
+bandes, fenetre 1472x600, viewport : 336 0 800 600
+etirer, fenetre 1227x1048, viewport : 0 0 1227 1048
+etirer, fenetre 1472x600, viewport : 0 0 1472 600
+fixe, fenetre 1227x1048, viewport : 413 374 400 300
+fixe, fenetre 1472x600, viewport : 536 150 400 300

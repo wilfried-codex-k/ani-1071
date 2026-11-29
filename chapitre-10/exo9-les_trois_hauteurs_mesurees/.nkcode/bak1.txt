@@ -1,0 +1,31 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+import os
+from Jenga import *
+from Jenga.GlobalToolchains import RegisterJengaGlobalToolchains
+
+# 1. On dit à Jenga où chercher le kit (dans le dossier Kits) et on le charge.
+kitpaths("%{LOCALAPPDATA}/Jenga/kits")
+loadkit("NKCanvas")
+
+with workspace("Ani1071"):
+    RegisterJengaGlobalToolchains()
+    configurations(["Debug", "Release"])
+    targetoses([TargetOS.WINDOWS])
+    targetarchs([TargetArch.X86_64])
+
+    with project("Ani1071"):
+        windowedapp() # Application fenêtrée
+        language("C++")
+        cppdialect("C++17")
+        location(".")
+        files(["src/**.cpp"])
+
+        warnings("Default")
+
+        # 2. On connecte le kit au projet
+        usenkcanvas() 
+
+        with filter("system:Windows"):
+            usetoolchain("clang-mingw")

@@ -1,0 +1,46 @@
+$ jenga build --target Ani1071 --config Debug --platform Windows-x86_64 --jenga-file "C:/Users/Pro/Desktop/ani-1071/chapitre-10/exo8-une_fenetre_qui_refuse_de_se_fermer/Ani1071.jenga"
+
+Configuration: Debug
+Target:        Windows x86_64
+Toolchain:     clang-mingw
+
+Build Order (1 projects):
+  1. Ani1071 [WINDOWED_APP]
+
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║  Project: Ani1071                                                        Kind: WINDOWED_APP  ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+ℹ Found 1 source file(s)
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                 Compilation Error: main.cpp                                  ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║ C:\Users\Pro\Desktop\ani-1071\chapitre-10\exo8-une_fenetre_qui_refuse_de_se_fermer\src\main. ║
+║ cpp:3:10: fatal error: 'NKCanvas/NkRenderWindow.h' file not found                            ║
+║     3 | #include "NKCanvas/NkRenderWindow.h"                                                 ║
+║       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~                                                 ║
+║ 1 error generated.                                                                           ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+✗ ✗ Compilation failed: C:\Users\Pro\Desktop\ani-1071\chapitre-10\exo8-une_fenetre_qui_refuse_de_se_fermer\src\main.cpp
+
+┌──────────────────────────────────────────────────────────────────────────────────────────────┐
+│  ✗ Build Failed                                                                 Time: 3.53s  │
+│ Errors: 2  | Failed files: 1                                                                 │
+└──────────────────────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+                                  BUILD FAILED                                  
+════════════════════════════════════════════════════════════════════════════════
+Projects Built:  0/1
+Failed:         1
+Errors:         2
+Time:           3.53s
+Status:         ✗ FAILURE
+════════════════════════════════════════════════════════════════════════════════
+
+Echecs (1) — a corriger :
+  ✗ Ani1071
+

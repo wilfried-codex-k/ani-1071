@@ -1,8 +1,8 @@
 Ce que j'ai vu au premier clic sur la croix :
-Le programme est resté ouvert et a affiché "fermeture refusee". Le système n'a rien fermé : c'est mon programme qui a refusé la demande.
+La vraie fenêtre est restée ouverte. Le journal a affiché "fermeture refusee". Le système n'a rien fermé : c'est mon programme qui a intercepté l'événement et a décidé de refuser cette demande.
 
 Comment j'ai du arreter le programme sans Close :
-Quand j'ai retiré la ligne qui ferme le programme, taper sur la croix ne l'arrêtait plus. J'ai dû utiliser Ctrl+C dans le terminal pour tuer le processus, sinon il tournait à l'infini.
+Quand j'ai retiré l'appel à fenetre.Close(), la fenêtre est devenue totalement bloquée. J'ai eu beau cliquer 5 fois sur la croix, elle ne réagissait plus. J'ai dû ouvrir le Gestionnaire des tâches de Windows, trouver le processus Ani1071.exe et forcer son arrêt.
 
 A quoi sert concretement ce detour :
 Ce détour permet de demander à l'utilisateur "voulez-vous enregistrer avant de quitter ?". Un programme qui ne peut pas refuser de se fermer ne peut pas poser cette question. C'est aussi ce qui permet d'annuler une fermeture accidentelle.

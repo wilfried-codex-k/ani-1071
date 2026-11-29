@@ -1,0 +1,7 @@
+# jcdb/1  Jenga Compilation DataBase
+compiler	C:/Users/Pro/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe
+msvc	0
+project	Ani1071
+dir	C:\Users\Pro\Desktop\ani-1071\chapitre-10\exo9-les_trois_hauteurs_mesurees
+std	c++17
+inc	C:\Users\Pro\AppData\Local\Jenga\Kits\NKCanvas\include

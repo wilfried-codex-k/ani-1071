@@ -1,0 +1,8 @@
+Ce qu'a donne la face sans le ramenage a zero :
+Sans le ramenage a zero, la face qui tourne le dos a la lampe obtient un produit scalaire negatif. Converti en uint8, ce nombre negatif devient une valeur tres grande (proche de 255), ce qui fait que la face cachee devient la plus lumineuse au lieu d'etre noire.
+
+De combien le temps a change en doublant les deux cotes :
+En passant de 320x240 a 640x480, le nombre de pixels est multiplie par 4. Sur ma machine, le temps est passe d'environ 162 microsecondes a 642 microsecondes, ce qui est bien un facteur 4. Le calcul de Lambert est fait pour chaque pixel, donc le temps est proportionnel au nombre de pixels.
+
+Pourquoi la carte graphique fait cela mieux que moi :
+La carte graphique est faite pour traiter des milliers de pixels en parallele (SIMD). Mon processeur traite les pixels un par un (sequentiellement). C'est pour cela que les cartes graphiques existent : pour faire ce que mon code C++ fait pixel par pixel, mais beaucoup plus vite.

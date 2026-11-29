@@ -1,8 +1,8 @@
-Ce que fait chaque version quand je maintiens :
-La version par événement fait avancer le carré d'un seul petit cran, puis s'arrête. Après un court délai, le système envoie des événements de répétition et le carré recommence à avancer par petits sauts, de façon saccadée (seulement 380 pixels parcourus). Les versions par état et par axe font avancer le carré de manière fluide et continue tant que la touche est enfoncée (900 pixels parcourus).
+Ce que j'ai vu au premier clic sur la croix :
+La vraie fenêtre est restée ouverte. Le journal a affiché "fermeture refusee". Le système n'a rien fermé : c'est mon programme qui a intercepté l'événement et a décidé de refuser cette demande.
 
-Ou j'ai deja vu le defaut de la premiere :
-J'ai déjà vu ce comportement quand je maintiens une touche sur le clavier pour taper du texte dans un éditeur, ou dans les menus d'un jeu vidéo ou d'un système. Le premier caractère s'écrit, il y a un temps d'arrêt, puis les caractères défilent très vite. C'est la répétition automatique du clavier gérée par le système (Windows).
+Comment j'ai du arreter le programme sans Close :
+Quand j'ai retiré l'appel à fenetre.Close(), la fenêtre est devenue totalement bloquée. J'ai eu beau cliquer 5 fois sur la croix, elle ne réagissait plus. J'ai dû ouvrir le Gestionnaire des tâches de Windows, trouver le processus Ani1071.exe et forcer son arrêt.
 
-Laquelle pour avancer, laquelle pour sauter, et pourquoi :
-Pour avancer, il faut utiliser l'état (ou l'axe). C'est quelque chose qui dure, on veut un mouvement continu, donc on interroge l'état de la touche à chaque image. Pour sauter, il faut utiliser l'événement. Un saut ne doit se déclencher qu'une seule fois au moment de l'appui (le front). Si on utilisait l'état, le personnage sauterait en boucle tant que la touche est maintenue.
+A quoi sert concretement ce detour :
+Ce détour permet de demander à l'utilisateur "voulez-vous enregistrer avant de quitter ?". Un programme qui ne peut pas refuser de se fermer ne peut pas poser cette question. C'est aussi ce qui permet d'annuler une fermeture accidentelle.

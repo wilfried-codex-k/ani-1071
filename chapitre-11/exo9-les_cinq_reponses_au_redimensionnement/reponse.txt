@@ -1,0 +1,8 @@
+Ce qui arrive au cercle dans chaque politique :
+En mode Etirer, le cercle devient un ovale car il est étiré dans le sens de la fenêtre. En mode Bandes, le cercle reste parfaitement rond car les proportions sont conservées. En mode Fixe, le cercle reste rond mais il est petit et ne remplit pas l'écran.
+
+Ce qu'une bande noire est reellement :
+Une bande noire n'est pas dessinée : c'est simplement la partie de la fenêtre que le viewport ne couvre pas. C'est le résultat d'un viewport plus petit que la fenêtre. Par exemple, pour une fenêtre de 1227x1048, le viewport est de 1227x920, laissant 128 pixels de hauteur non couverts (64 en haut, 64 en bas).
+
+Celle que je choisis pour mon jeu, et ce que j'accepte de perdre :
+Je choisis la politique Bandes noires. J'accepte de perdre une partie de l'écran (qui reste noire), mais je gagne en garantissant que le jeu ne sera jamais déformé, et que tous les joueurs verront exactement la même chose, quelle que soit la taille de leur écran.
