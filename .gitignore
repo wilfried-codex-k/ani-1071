@@ -1,0 +1,7 @@
+Build/
+logs/
+.nkcode/
+.jenga/
+*.exe
+*.lib
+*.obj
