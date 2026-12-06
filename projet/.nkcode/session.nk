@@ -1,8 +1,6 @@
 nksession/2
 active 2
 ui 0 1
-F 10 35 0 0 0 C:/Users/Pro/Desktop/ani-1071/projet/tests/tests.jenga
-F 106 1 0 0 0 C:/Users/Pro/Desktop/ani-1071/projet/tests/main.cpp
-F 39 39 0 0 0 C:/Users/Pro/Desktop/ani-1071/projet/CoursNkentseu.jenga
-F 109 1 0 0 0 C:/Users/Pro/Desktop/ani-1071/projet/regles/Plateau.cpp
-F 58 2 0 0 0 C:/Users/Pro/Desktop/ani-1071/projet/regles/Plateau.h
+F 0 0 0 0 0 C:/ani-1071/projet/projet/CoursNkentseu.jenga
+F 0 0 0 0 0 C:/ani-1071/projet/projet/regles/Plateau.cpp
+F 4 13 0 0 0 C:/ani-1071/projet/projet/regles/Plateau.h
