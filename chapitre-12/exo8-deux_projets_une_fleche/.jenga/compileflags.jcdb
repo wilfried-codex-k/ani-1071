@@ -1,0 +1,11 @@
+# jcdb/1  Jenga Compilation DataBase
+compiler	C:/Users/Pro/AppData/Local/Programs/NKCode/tools/compilers/llvm-mingw/bin/x86_64-w64-mingw32-clang++.exe
+msvc	0
+project	Regles
+dir	C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Regles
+std	c++17
+inc	C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Regles\src
+project	Ecran
+dir	C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Ecran
+std	c++17
+inc	C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Regles\src

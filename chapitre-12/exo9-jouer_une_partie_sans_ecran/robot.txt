@@ -1,0 +1,2 @@
+1000 parties jouees en 13751 microsecondes
+Victoires du robot : 1000

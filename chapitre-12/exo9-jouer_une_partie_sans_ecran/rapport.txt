@@ -1,0 +1,8 @@
+Test du rejeu sans horloge (normal) :
+Lancement des tests...
+SUCCES : Les deux parties sont identiques (deterministe).
+
+Test du rejeu avec une erreur volontaire (rand) :
+Lancement des tests...
+ECHEC : Les deux parties ont diverge !
+Assertion failed: false, file Regles/tests/test_partie.cpp, line 23

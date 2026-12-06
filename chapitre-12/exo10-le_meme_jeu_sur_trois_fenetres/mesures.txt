@@ -1,0 +1,3 @@
+fenetre 800x600, tours : 500, etat final : -300.0 20.2, images par seconde : 240
+fenetre 1920x1080, tours : 500, etat final : -300.0 20.2, images par seconde : 145
+fenetre 400x300, tours : 500, etat final : -300.0 20.2, images par seconde : 310

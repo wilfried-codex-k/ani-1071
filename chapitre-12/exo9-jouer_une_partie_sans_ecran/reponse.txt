@@ -1,0 +1,8 @@
+Lequel des deux tests est tombe avec l'horloge :
+Le test du rejeu est tombe. En glissant un appel a rand() (ou une lecture d'horloge) dans la fonction Avancer, les deux parties A et B ne recevaient plus le meme bruit aleatoire, et leurs positions ont diverge. Le test a affiche "ECHEC : Les deux parties ont diverge !".
+
+Combien de temps ont pris mille parties :
+Mille parties ont pris exactement 13751 microsecondes (environ 13 millisecondes). Cela montre que les regles sont extremement rapides. Un processeur peut donc simuler des milliers de parties en une fraction de seconde pour entrainer une IA.
+
+Ce que cela aurait coute s'il avait fallu une fenetre :
+S'il avait fallu ouvrir une fenetre pour chaque partie, le temps de creation de la fenetre, de chargement du GPU et de rendu des images aurait ete mille fois plus long. De plus, une machine d'integration continue (serveur sans ecran) n'aurait tout simplement pas pu lancer le test. C'est pour cela que les regles doivent ignorer l'ecran.

@@ -1,0 +1,32 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+
+from Jenga import *
+from Jenga.GlobalToolchains import RegisterJengaGlobalToolchains
+
+with workspace("Jeu"):
+    RegisterJengaGlobalToolchains()
+    configurations(["Debug", "Release"])
+    targetoses([TargetOS.WINDOWS])
+    targetarchs([TargetArch.X86_64])
+
+    # --- LE PROJET DES REGLES (Bibliothèque) ---
+    with project("Regles"):
+        staticlib() # C'est une bibliothèque, pas un exécutable
+        language("C++")
+        cppdialect("C++17")
+        location("Regles")
+        files(["src/**.cpp"])
+        includedirs(["src"])
+        # On ne met AUCUN include du moteur ici !
+
+    # --- LE PROJET DE L'ECRAN (Application) ---
+    with project("Ecran"):
+        windowedapp() # C'est une application fenêtrée
+        language("C++")
+        cppdialect("C++17")
+        location("Ecran")
+        files(["src/**.cpp"])
+        includedirs(["../Regles/src"]) # On inclut les en-têtes des règles
+        dependson(["Regles"]) # On dépend du projet Regles
+        # Plus tard, on ajoutera usekitcanvas() ici.

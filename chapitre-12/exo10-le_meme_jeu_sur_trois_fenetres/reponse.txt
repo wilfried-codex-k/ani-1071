@@ -1,0 +1,10 @@
+Mes trois releves :
+Fenetre 800x600 : 500 tours, balle en (-300.0, 20.2).
+Fenetre 1920x1080 : 500 tours, balle en (-300.0, 20.2).
+Fenetre 400x300 : 500 tours, balle en (-300.0, 20.2).
+
+Ce qui change entre les trois, et ce qui ne change pas :
+Ce qui change est le nombre d'images par seconde (la fluidite). Plus la fenetre est grande, plus l'affichage est lent. Ce qui ne change pas est la logique du jeu : le nombre de tours (500) et l'etat final de la balle restent identiques quelle que soit la taille de la fenetre.
+
+Ou etait ma regle en pixels, si j'en avais une :
+Je n'avais pas de regle en pixels. Les positions dans la classe Partie sont exprimees en unites du monde (0 a 200), et c'est uniquement l'ecran qui convertit ces unites en pixels pour l'affichage. C'est pour cela que le jeu est identique sur les trois fenetres.

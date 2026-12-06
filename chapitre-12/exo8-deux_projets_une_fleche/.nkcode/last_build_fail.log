@@ -1,0 +1,46 @@
+$ jenga build --target Regles --config Debug --platform Windows-x86_64 --jenga-file "C:/Users/Pro/Desktop/ani-1071/chapitre-12/exo8-deux_projets_une_fleche/jeu.jenga"
+
+Configuration: Debug
+Target:        Windows x86_64
+Toolchain:     clang-mingw
+
+Build Order (1 projects):
+  1. Regles [STATIC_LIB]
+
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║  Project: Regles                                                           Kind: STATIC_LIB  ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+ℹ Found 1 source file(s)
+
+╔══════════════════════════════════════════════════════════════════════════════════════════════╗
+║                                Compilation Error: partie.cpp                                 ║
+╠══════════════════════════════════════════════════════════════════════════════════════════════╣
+║ C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Regles\src\partie.cpp ║
+║ :1:10: fatal error: 'NKCanvas/App/NkCanvasApp.h' file not found                              ║
+║     1 | #include "NKCanvas/App/NkCanvasApp.h"                                                ║
+║       |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~                                                ║
+║ 1 error generated.                                                                           ║
+╚══════════════════════════════════════════════════════════════════════════════════════════════╝
+
+✗ ✗ Compilation failed: C:\Users\Pro\Desktop\ani-1071\chapitre-12\exo8-deux_projets_une_fleche\Regles\src\partie.cpp
+
+┌──────────────────────────────────────────────────────────────────────────────────────────────┐
+│  ✗ Build Failed                                                                 Time: 0.13s  │
+│ Errors: 2  | Failed files: 1                                                                 │
+└──────────────────────────────────────────────────────────────────────────────────────────────┘
+
+════════════════════════════════════════════════════════════════════════════════
+                                  BUILD FAILED                                  
+════════════════════════════════════════════════════════════════════════════════
+Projects Built:  0/1
+Failed:         1
+Errors:         2
+Time:           0.14s
+Status:         ✗ FAILURE
+════════════════════════════════════════════════════════════════════════════════
+
+Echecs (1) — a corriger :
+  ✗ Regles
+

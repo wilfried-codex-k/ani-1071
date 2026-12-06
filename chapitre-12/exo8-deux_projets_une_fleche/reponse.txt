@@ -1,0 +1,8 @@
+Ce qui est passe dans Regles et ce qui est reste dans Ecran :
+Dans Regles, j'ai mis la classe Partie, les positions (mBalle, mRaquetteG, mRaquetteD) et les vitesses. C'est la logique pure du jeu. Dans Ecran, j'ai mis la classe AppJeu, la traduction des touches du clavier en intentions (NkEvents().IsKeyDown), la boucle de jeu et le dessin via NKCanvas (GetRenderer2D). J'ai aussi mis la conversion des unites du monde vers les pixels (multiplication par 4).
+
+Le message exact quand j'ai inclus NKCanvas dans les regles :
+J'ai ajoute #include "NKCanvas/App/NkCanvasApp.h" dans Regles/src/partie.cpp. La compilation a echoue avec le message exact : "fatal error: 'NKCanvas/App/NkCanvasApp.h' file not found". C'est l'etape de compilation (le compilateur) qui a echoue, car le projet Regles n'a pas de includedirs vers le kit NKCanvas.
+
+Pourquoi une regle verifiee par la machine vaut mieux qu'une convention :
+Une convention humaine finit toujours par etre oubliee ou violee, surtout quand on est presse. Une regle verifiee par la machine (ici, par Jenga) est une garantie absolue : si quelqu'un essaie de mettre du code graphique dans les regles, le projet ne compile tout simplement pas. Cela evite de creer des bugs impossibles a tracer plus tard, et ca vaut mieux que n'importe quelle note de reunion.
