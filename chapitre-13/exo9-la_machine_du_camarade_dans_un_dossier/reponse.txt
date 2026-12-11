@@ -1,0 +1,8 @@
+Le code de sortie que j'ai obtenu, et ce qu'il veut dire :
+Le code de sortie obtenu lors de l'essai 2 est 0xC0000135. Cela signifie STATUS_DLL_NOT_FOUND, c'est-à-dire que Windows n'a pas trouvé une bibliothèque dynamique (.dll) dont le programme avait besoin pour démarrer.
+
+Pourquoi l'essai 1 reussit alors qu'il ne prouve rien :
+L'essai 1 réussit parce que le PATH de mon ordinateur contient le dossier du compilateur. Le programme trouve donc les bibliothèques sans qu'elles soient dans son propre dossier. Mais sur la machine d'un camarade qui n'a pas le compilateur, ce PATH n'existe pas, et le programme plantera.
+
+Ce que mon camarade aurait vu a l'ecran :
+Mon camarade n'aurait vu absolument rien. Pas de fenêtre, pas de message d'erreur, pas de journal. Le programme se serait arrêté instantanément en arrière-plan avec le code 0xC0000135. C'est le bug le plus difficile à diagnostiquer car il est totalement silencieux.

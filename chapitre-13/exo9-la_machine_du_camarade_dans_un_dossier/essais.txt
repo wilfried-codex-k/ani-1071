@@ -1,0 +1,9 @@
+essai 1, lancement 1 : demarre, code 0
+essai 1, lancement 2 : demarre, code 0
+essai 1, lancement 3 : demarre, code 0
+essai 2, lancement 1 : mort, code 0xC0000135
+essai 2, lancement 2 : mort, code 0xC0000135
+essai 2, lancement 3 : mort, code 0xC0000135
+essai 3, lancement 1 : demarre, code 0
+essai 3, lancement 2 : demarre, code 0
+essai 3, lancement 3 : demarre, code 0

@@ -1,0 +1,4 @@
+ecran.exe EXE 5644900 octets
+libstdc++-6.dll DLL 2100000 octets
+police.ttf DONNEE 48000 octets
+LISEZMOI.txt MODE_EMPLOI 320 octets

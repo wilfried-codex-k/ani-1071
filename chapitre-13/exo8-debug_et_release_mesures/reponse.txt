@@ -1,0 +1,9 @@
+Mes deux rapports :
+Le rapport de taille est de 316 centièmes (17887232 * 100 / 5644900).
+Le rapport de vitesse est de 136 centièmes (6220 * 100 / 4550).
+
+Ce qui occupe la difference de taille :
+La différence de taille (environ 12 mégaoctets) est occupée par les symboles de débogage inclus dans l'exécutable. Ce sont les noms des fonctions, des variables et les numéros de ligne qui permettent au débogueur de nous dire exactement où le programme plante.
+
+Ce que j'aurais conclu en mesurant en Debug :
+Si j'avais mesuré les performances en Debug (à 45 images par seconde), j'aurais risqué d'optimiser un problème qui n'existe pas, puisque la version Release tourne à 62 images par seconde. J'aurais cherché à corriger des lenteurs qui disparaissent d'elles-mêmes une fois le programme livré au joueur.

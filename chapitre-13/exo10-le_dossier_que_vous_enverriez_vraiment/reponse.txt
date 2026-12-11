@@ -1,0 +1,8 @@
+Comment j'ai regle le chemin de mes ressources :
+Au début, mon jeu cherchait les ressources par rapport au dossier où on lançait l'exécutable. Si on le lançait depuis le Bureau, il ne trouvait plus rien. J'ai corrigé le problème en utilisant des ressources embarquées dans l'exécutable (via la génération de fichiers .h) ou en forçant la lecture des fichiers depuis le dossier de l'exécutable (GetModuleFileName sous Windows).
+
+Ce que la personne qui a essaye a du faire :
+La personne a simplement téléchargé le dossier zip, l'a extrait sur son Bureau, et a double-cliqué sur le fichier ecran.exe. Elle n'a eu besoin d'installer aucun outil de développement ni aucune bibliothèque supplémentaire.
+
+Ce que j'ai oublie et qu'elle a trouve :
+J'avais oublié de vérifier si les trois bibliothèques dynamiques du compilateur (libstdc++-6.dll, etc.) étaient bien présentes. La personne m'a fait remarquer que sur son PC, le jeu ne se lançait pas. J'ai donc ajouté ces trois fichiers DLL à côté de l'exécutable dans le dossier de livraison, et c'était réglé.
