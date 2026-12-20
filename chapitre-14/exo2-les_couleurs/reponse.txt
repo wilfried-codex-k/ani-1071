@@ -1,0 +1,8 @@
+Ce qui change entre A et B :
+Seuls les symboles changent. Ligne 2 : A donne ..v.. et B donne ..3... Ligne 3 : A donne .jvvo et B donne .2337. Ligne 4 : A donne cjjvo et B donne 12237. Par exemple le T s'écrit v dans A et 3 dans B, le O s'écrit j dans A et 2 dans B. La première ligne, ....., est identique dans les deux sorties, puisqu'elle ne contient aucune forme.
+
+Ce qui ne change jamais :
+La grille d'entrée est la même dans A et dans B, donc les cases vides restent exactement aux mêmes endroits, et le nombre de cases pleines aussi : les deux sorties se terminent par CASES 10. Si je remplace chaque symbole par un X dans les deux sorties, j'obtiens le même dessin : ..X.. en ligne 2, .XXXX en ligne 3, XXXXX en ligne 4. Avec ma propre palette (palette.txt), le scénario A donne ..%.., .#%%+ et @##%+ : encore une fois les mêmes cases occupées, et toujours CASES 10.
+
+Pourquoi la couleur n'est pas une regle :
+Parce que les règles ne regardent que « vide ou plein » : une collision, une ligne pleine, un effacement ou un score ne dépendent pas de la lettre qui occupe la case. La palette est lue après la grille et ne la modifie jamais : je peux changer les sept symboles sans changer une seule case de la grille ni le moindre résultat du jeu. La couleur est donc une décision d'affichage, qui appartient à l'écran, et non une règle du jeu. C'est la même frontière que celle du chapitre 12 : les règles décident, l'écran traduit.

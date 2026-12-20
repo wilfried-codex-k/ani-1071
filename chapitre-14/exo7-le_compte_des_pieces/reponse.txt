@@ -1,0 +1,8 @@
+Le test qui dit pas encore :
+Je prends le niveau du scénario B, avec les quatre déplacements donnés. Le joueur a ramassé la pièce en (3, 2), mais la pièce en (5, 1) est toujours là. Mon programme doit donc afficher, pour le dernier déplacement, 3 2 RESTE |, puis comme dernière ligne PAS ENCORE GAGNE. C'est exactement ce que j'obtiens.
+
+Le test qui dit gagne :
+Je prends le même niveau et j'ajoute deux déplacements, 1 0 puis 1 -1. Le joueur passe par (4, 2) en laissant 4 2 RESTE |, puis atteint (5, 1) et ramasse la dernière pièce, d'où 5 1 RESTE AUCUNE. Mon programme doit alors terminer par GAGNE AU PAS 6 : le pas 6 est le premier déplacement après lequel il ne reste aucune pièce. C'est ce que j'obtiens.
+
+Pourquoi le premier compte le plus :
+Un programme qui annonce toujours la victoire réussit le test « gagné » sans rien vérifier, alors qu'il échoue tout de suite au test « pas encore », puisqu'il affiche GAGNE là où il reste une pièce. Seul le test « pas encore » sépare donc un programme correct d'un programme qui gagne trop tôt. Et une victoire annoncée trop tôt est un défaut silencieux : le jeu s'arrête, rien ne signale d'erreur, et le joueur croit avoir fini alors qu'une pièce l'attend encore.
