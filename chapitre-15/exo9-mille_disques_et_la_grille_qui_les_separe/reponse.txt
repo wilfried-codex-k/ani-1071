@@ -1,0 +1,8 @@
+La taille de case que j'ai choisie :
+J'ai choisi des cases de 20 pour des disques de diametre 10. Une case ne doit pas etre plus petite que le diametre, sinon les huit voisines ne suffisent plus. J'ai essaye 10, 20, 40 et 80 : la case de 10 fait le moins de tests, mais elle demande de parcourir plus de cases, et la case de 20 donne les meilleurs temps. A 40 et 80, le nombre de tests augmente trop.
+
+Ce que les deux courbes montrent :
+La courbe naive a la forme d'une parabole : quand on double le nombre de disques, le nombre de tests est multiplie par environ quatre. La courbe de la grille est presque une droite : le nombre de tests augmente a peu pres comme le nombre de disques. La densite est gardee constante, la surface grandit avec le nombre de disques.
+
+Comment j'ai verifie que la grille ne manque rien :
+Pour chaque taille, les deux methodes notent les paires en collision. Je trie les deux listes puis je les compare paire par paire. Elles sont identiques pour 100, 200, 400, 800 et 1600 disques. La grille teste la case du disque et les huit cases voisines, donc les collisions sur les frontieres ne sont pas oubliees.

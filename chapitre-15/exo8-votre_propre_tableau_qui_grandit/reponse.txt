@@ -1,0 +1,8 @@
+Mes deux mesures :
+Pour 10000 insertions avec une capacite initiale de 1, le doublement fait 14 agrandissements et recopie 16383 elements. Le pas de 10 fait 1000 agrandissements et recopie 4996000 elements, soit environ 305 fois plus.
+
+Le calcul qui explique l'ecart :
+Avec le doublement, on recopie 1 + 2 + 4 + ... + 8192 = 16383 elements. Cette somme reste toujours inferieure a deux fois le nombre d'elements. Avec le pas de 10, on recopie 1 + 11 + 21 + ... + 9991 : il y a 1000 termes, la somme vaut 1000 x (1 + 9991) / 2 = 4996000. Le nombre d'agrandissements est proportionnel a n et chaque recopie aussi, donc le total grandit comme le carre de n.
+
+Ce que la regle des trois m'a evite :
+Sans constructeur de copie ni affectation, deux tableaux partageraient le meme pointeur. Modifier l'un modifierait l'autre, et les deux destructeurs libereraient la meme memoire : c'est une double liberation, qui fait souvent planter le programme.

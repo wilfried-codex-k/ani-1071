@@ -1,0 +1,8 @@
+Ce que j'ai enregistre :
+J'ai enregistre les entrees du joueur a chaque pas (gauche, droite ou rien) sur 6000 pas d'un jeu ou une balle rebondit dans un carre autour d'un obstacle rond. Le rejeu part du meme etat de depart et relit les memes entrees. Il est identique a chaque pas.
+
+Pourquoi j'enregistre les entrees et pas les etats :
+Rejouer des etats enregistres redonne forcement les memes etats, donc cela ne prouve rien. En enregistrant les entrees, le jeu doit recalculer chaque etat : si le calcul n'est pas deterministe, la comparaison le montre. Les entrees prennent aussi moins de place.
+
+Combien de pas entre la cause et le symptome :
+J'ai modifie x de son dernier chiffre au pas 40. L'ecart au premier pas est de 1 sur les bits du flottant, invisible a l'ecran. Il devient visible (au moins une unite) au pas 490, soit 450 pas apres la cause, car les rebonds sur l'obstacle rond amplifient l'ecart.
